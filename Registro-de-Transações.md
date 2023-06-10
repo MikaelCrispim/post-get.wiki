@@ -1,0 +1,1 @@
+Nesta página o usuário consegue registrar novas transações no banco de dados, onde ele envia os dados de Forma de Pagamento, Data de Pagamento, Valor e se foi Recebida ou Enviada, todos os dados são obrigatórios.
